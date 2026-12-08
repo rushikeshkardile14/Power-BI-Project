@@ -12,14 +12,12 @@ An interactive **Power BI dashboard** that analyses global cybersecurity threats
 ## 📑 Table of Contents
 
 - [🔍 Project Overview](#-project-overview)
-- [🖼️ Dashboard Preview](#️-dashboard-preview)
 - [📊 Key Metrics (KPIs)](#-key-metrics-kpis)
 - [📈 Dashboard Visuals](#-dashboard-visuals)
 - [🎛️ Interactivity](#️-interactivity)
 - [💡 Key Insights](#-key-insights)
 - [🛠️ Tools & Skills](#️-tools--skills)
 - [🚀 How to Use](#-how-to-use)
-- [📁 Repository Contents](#-repository-contents)
 - [🎯 Project Goal](#-project-goal)
 - [👤 Author](#-author)
 
@@ -35,12 +33,6 @@ This project turns a global cybersecurity threats dataset into a single-page, da
 - 📅 How have attacks, losses, affected users, and resolution times changed over the years?
 
 The report page is designed in a **4K (3840 × 2160)** layout and titled **"Global CyberSecurity Threat Analysis"**.
-
----
-
-## 🖼️ Dashboard Preview
-
-
 
 ---
 
